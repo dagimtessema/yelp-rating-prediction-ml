@@ -1,6 +1,5 @@
 pandas
 scikit-learn
 matplotlib
-seaborn
-jupyter
+jupyter notebook
 numpy
