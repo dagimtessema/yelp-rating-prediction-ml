@@ -2,15 +2,14 @@
 A machine learning project that predicts Yelp business ratings using multiple linear regression analysis. The model combines business attributes, user metrics, and review sentiment to forecast restaurant ratings with R² = 0.68 on test data.
 
 ## 📊 Overview
+This project demonstrates a complete data science workflow using the Yelp Open Dataset:  
 
-This project demonstrates a complete data science workflow using the Yelp Open Dataset:
-
-   Predicts: Business rating (1-5 stars) 
-   Features: 24 business, user, and review metrics
-   Model: Linear Regression with feature engineering
-   Performance: R² = 0.68 on test data
-   Dataset: Yelp Open Dataset (business, review, user, check-in data,etc)
-  
+      Predicts: Business rating (1-5 stars)  
+      Features: 24 business, user, and review metrics  
+      Model: Linear Regression with feature engineering  
+      Performance: R² = 0.68 on test data  
+      Dataset: Yelp Open Dataset (business, review, user, check-in data,etc)
+   
 ## 🛠️ Methodology
 
     Data Loading: Processed JSON files with pandas
@@ -20,10 +19,10 @@ This project demonstrates a complete data science workflow using the Yelp Open D
 
 ## 📈 Key Results
 
-    Training R²: 0.68
-    Testing R²: 0.67
+    Training R²: 0.6807
+    Testing R²: 0.6782
     Best Predictor: Average review sentiment
-    Model Performance: Minimal overfitting (0.01 difference)
+    Model Performance: Minimal overfitting (0.0025 difference)
 
 ## 🧠 Technologies Used
 
@@ -57,17 +56,19 @@ jupyter notebook yelp_regression_Dagim.ipynb
 ```
 
 ## 📁 File Structure
-├── yelp_regression_Dagim.ipynb    # Main analysis notebook
-├── README.md                      # Project documentation
-├── requirements.txt               # Python dependencies
-├── .gitignore                     # Files to ignore
-├── .gitattributes                 # Git LFS configuration
-└── data/
-    └── raw/                       # Original JSON files
-        ├── yelp_business.json
-        ├── yelp_review.json
-        ├── yelp_user.json
-        └── yelp_checkin.json
+├── yelp_regression_Dagim.ipynb # Main analysis notebook  
+├── README.md # Project documentation  
+├── requirements.txt # Python dependencies  
+├── .gitignore # Files to ignore  
+├── .gitattributes # Git LFS configuration  
+└── data/  
+└── raw/ # Original JSON files  
+
+|  
+ ├── yelp_business.json  
+ ├── yelp_review.json  
+ ├── yelp_user.json  
+ └── yelp_checkin.json  
 
 ## 📊 Key Findings
     Sentiment Analysis: Review sentiment is the strongest predictor of business ratings
