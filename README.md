@@ -13,7 +13,7 @@ This project demonstrates a complete data science workflow using the Yelp Open D
 ## 🛠️ Methodology
 
     Data Loading: Processed JSON files with pandas
-    Feature Engineering: Created sentiment scores, user activity metrics, and business attributes
+    Feature Engineering: created models with different sets of features to assess prediction power
     Model Training: Linear regression with 24 engineered features
     Evaluation: R² scores, scatter plots, and residual analysis
 
@@ -26,13 +26,13 @@ This project demonstrates a complete data science workflow using the Yelp Open D
 
 ## 🧠 Technologies Used
 
-    Python Libraries: pandas, scikit-learn, matplotlib, seaborn, numpy
+    Python Libraries: pandas, scikit-learn, matplotlib, numpy
     Development Environment: Jupyter Notebook
     Data Format: JSON (Yelp Open Dataset)
     Version Control: Git with Git LFS for large files
 
 ## 🚀 Getting Started
-Prerequisites
+### Prerequisites
 
 Make sure you have Python and Jupyter Notebook installed:
 ``` bash
@@ -40,10 +40,10 @@ Make sure you have Python and Jupyter Notebook installed:
 jupyter --version
 ```
 
-## Installation
+### Installation
   1. Clone the repository:
  ``` bash
- git clone https://github.com/yourusername/yelp-rating-prediction-ml.git
+ git clone https://github.com/dagimtessema/yelp-rating-prediction-ml.git
  cd yelp-rating-prediction-ml
 ```
  2. Install required packages:
@@ -62,17 +62,15 @@ jupyter notebook yelp_regression_Dagim.ipynb
 ├── .gitignore # Files to ignore  
 ├── .gitattributes # Git LFS configuration  
 └── data/  
-└── raw/ # Original JSON files  
-
-|  
- ├── yelp_business.json  
- ├── yelp_review.json  
- ├── yelp_user.json  
- └── yelp_checkin.json  
+&ensp;└── raw/ # Original JSON files    
+&emsp; ├── yelp_business.json  
+&emsp; ├── yelp_review.json  
+&emsp; ├── yelp_user.json  
+&emsp; └── yelp_checkin.json  
 
 ## 📊 Key Findings
     Sentiment Analysis: Review sentiment is the strongest predictor of business ratings
-    Business Attributes: Features like WiFi and parking have minimal impact on ratings
+    Business Attributes: Binary features like WiFi and parking have minimal impact on ratings
     User Metrics: Average number of friends and review count contribute to predictions
     Model Limitations: Human behavior and subjective experiences create inherent prediction limits
 
